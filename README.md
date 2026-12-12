@@ -3,7 +3,7 @@
 Public, unsigned copy of the Relay Launcher ruleset.
 
 - File: [`relay-rules.json`](./relay-rules.json)
-- Revision: `2026-12-12.2`
+- Revision: `2026-12-12.3`
 - Raw URL: https://raw.githubusercontent.com/saigonyangan-dev/relay-rules/main/relay-rules.json
 
 This repository publishes the rules as plain JSON only. It does not include a signature file.
